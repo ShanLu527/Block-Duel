@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0d0337812f0227a4d83c27e3fda38172, type: 3}
+  m_Name: 2flame Block
+  m_EditorClassIdentifier: 
+  itemID: 2
+  itemName: "\u70C8\u7130\u65B9\u5757"
+  NeedGoldNum: 2
+  itemType: 1
+  itemIcon: {fileID: -1602308594, guid: 41e9f179335973642843bd33d68c40e3, type: 3}
+  isStackable: 1
+  itemAmount: 0
+  itemDescription: "\u70C8\u7130\u65B9\u5757\uFF0C\u4EBA\u4EEC\u7AD9\u5728\u4E0A\u9762\u4F1A\u707C\u70ED\u96BE\u5FCD\uFF0C\u70E7\u4F24\u8EAB\u4F53\u3002"
+  tileSource: {fileID: 11400000, guid: 0779858ac3330e74ebf5a492422949bf, type: 2}
+  CreateCD: 0.3
+  OneGroupNum: 3
+  CD: 0
