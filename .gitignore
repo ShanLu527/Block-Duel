@@ -1,4 +1,4 @@
-# Unity 生成目录（体积大、可重建）
+# ===== Unity 生成目录（体积大、可重建）=====
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
@@ -8,10 +8,16 @@
 [Uu]ser[Ss]ettings/
 [Mm]emoryCaptures/
 [Rr]ecordings/
+[Ee]xport[Oo]bj/
 
-# IDE / 解决方案文件（Unity 会自动生成）
+# ===== ParrelSync 多开副本（克隆出来的项目副本，不入库）=====
+/ParrelSync/
+/ParrelSync.csproj
+
+# ===== IDE / 解决方案文件（Unity 自动生成）=====
 .vs/
 .idea/
+.vscode/
 *.csproj
 *.sln
 *.suo
@@ -25,14 +31,20 @@
 *.opendb
 *.VC.db
 
-# Unity 生成产物
+# ===== Unity 生成产物 =====
 sysinfo.txt
 *.apk
 *.aab
 *.unitypackage
 *.app
 crashlytics-build.properties
+*.tmp
+*.bak
 
-# 系统文件
+# ===== 本地工具配置（可能含 token，不要提交）=====
+.mcp.json
+
+# ===== 系统文件 =====
 .DS_Store
 Thumbs.db
+desktop.ini
