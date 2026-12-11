@@ -48,3 +48,7 @@ crashlytics-build.properties
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# ===== macOS 压缩包残留 =====
+__MACOSX/
+._*
